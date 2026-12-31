@@ -20,6 +20,10 @@ challenge, a check or test, and a mini-project.
 | [07 · Quiz game](notebooks/07_quiz_game.ipynb) | dictionaries, combining skills | Geography quiz | [Open](https://colab.research.google.com/github/srisriSVM/python-adventures/blob/main/notebooks/07_quiz_game.ipynb) |
 | [08 · Robot maze](notebooks/08_robot_maze.ipynb) | grid logic, functions, game rules | Custom puzzle game | [Open](https://colab.research.google.com/github/srisriSVM/python-adventures/blob/main/notebooks/08_robot_maze.ipynb) |
 
+## Practice missions
+
+After a lesson, try its [self-checking practice companion](practice/README.md). Start with [Practice 01 in Colab](https://colab.research.google.com/github/srisriSVM/python-adventures/blob/main/practice/01_first_steps_practice.ipynb). The practice roadmap covers all eight lessons; practice 01 is the pilot.
+
 ## Use Google Colab (no local setup)
 
 Click **Open** beside any lesson above to open the GitHub notebook in Colab.
